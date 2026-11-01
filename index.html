@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="Youmir Programmer - منصة تعليم البرمجة والكمبيوتر بالعربية والإنجليزية">
+  <title>Youmir Programmer | تعلم. طبّق. احترف.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">Y</span><span>YOUMIR <b>PROGRAMMER</b><small data-i18n="tagline">منصتك لبناء مستقبلك الرقمي</small></span></a>
+  <nav><a href="#courses" data-i18n="navCourses">الكورسات</a><a href="#about" data-i18n="navAbout">عن المنصة</a><a href="#faq" data-i18n="navFaq">الأسئلة الشائعة</a></nav>
+  <div class="top-actions"><button class="lang-btn" id="langBtn">EN</button><button class="btn btn-outline" id="loginBtn" data-i18n="login">تسجيل الدخول</button><button class="btn btn-gold" id="dashboardBtn" data-i18n="myLearning">تعلمي</button><button class="menu-btn" id="menuBtn" aria-label="القائمة">☰</button></div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-glow"></div><div class="hero-content">
+    <div class="eyebrow"><span class="dot"></span><span data-i18n="heroEyebrow">منصة تعليمية للمستقبل</span></div>
+    <h1 data-i18n="heroTitle">حوّل شغفك بالتكنولوجيا<br><em>إلى مهارة تصنع مستقبلك.</em></h1>
+    <p data-i18n="heroText">تعلّم البرمجة ومهارات الكمبيوتر من خلال كورسات عملية، محتوى واضح، ومشاريع تساعدك على تطبيق ما تتعلمه.</p>
+    <div class="hero-actions"><a class="btn btn-gold btn-large" href="#courses" data-i18n="browse">استكشف الكورسات <span>←</span></a><button class="btn btn-ghost btn-large" id="howBtn" data-i18n="howItWorks">كيف تعمل المنصة؟</button></div>
+    <div class="hero-stats"><div><strong>+<span>12</span></strong><small data-i18n="statCourses">مساراً تعليمياً</small></div><div><strong>+<span>1,500</span></strong><small data-i18n="statStudents">متعلم</small></div><div><strong><span>4.9</span> ★</strong><small data-i18n="statRating">تقييم المتعلمين</small></div></div>
+  </div>
+  <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="code-window"><div class="window-bar"><i></i><i></i><i></i><span>your_future.js</span></div><pre><span class="code-purple">const</span> <span class="code-blue">future</span> = {
+  passion: <span class="code-green">"technology"</span>,
+  skills: [<span class="code-green">"code"</span>, <span class="code-green">"create"</span>],
+  success: <span class="code-orange">true</span>
+};
+
+<span class="code-purple">function</span> <span class="code-blue">buildFuture</span>() {
+  <span class="code-purple">return</span> learn() + practice();
+}
+
+<span class="code-yellow">You</span>.<span class="code-blue">startToday</span>();<span class="cursor">▋</span></pre></div><div class="floating-card"><span>✦</span><div><b data-i18n="learnCard">تعلّم مهارة جديدة</b><small data-i18n="learnCardSub">خطوة صغيرة كل يوم</small></div></div></div>
+</section>
+
+<section class="trust-strip"><span data-i18n="trustText">ابدأ من الصفر، وتقدّم خطوة بخطوة</span><div><b>HTML & CSS</b><b>JavaScript</b><b>Python</b><b>Microsoft Office</b></div></section>
+
+<section class="section courses-section" id="courses">
+  <div class="section-heading"><div><span class="eyebrow" data-i18n="coursesEyebrow">مكتبة التعلم</span><h2 data-i18n="coursesTitle">اختر طريقك إلى <em>الاحتراف</em></h2><p data-i18n="coursesText">كورسات مصممة لتتعلم بالممارسة، مهما كان مستواك.</p></div><a href="#courses" class="text-link" data-i18n="viewAll">عرض كل الكورسات ↗</a></div>
+  <div class="course-tools"><div class="search-box"><span>⌕</span><input id="searchInput" data-i18n-placeholder="searchPlaceholder" placeholder="ابحث عن كورس أو مهارة..."></div><div class="filters" id="filters"><button class="filter active" data-filter="all" data-i18n="all">الكل</button><button class="filter" data-filter="free" data-i18n="free">مجاني</button><button class="filter" data-filter="paid" data-i18n="paid">مدفوع</button><button class="filter" data-filter="programming" data-i18n="programming">برمجة</button><button class="filter" data-filter="computer" data-i18n="computer">كمبيوتر</button></div></div>
+  <div class="course-grid" id="courseGrid"></div>
+</section>
+
+<section class="feature-section" id="about"><div class="feature-copy"><span class="eyebrow" data-i18n="whyEyebrow">لماذا Youmir؟</span><h2 data-i18n="whyTitle">تعلّم بطريقة تناسب <em>طموحك.</em></h2><p data-i18n="whyText">مش مجرد فيديوهات؛ تجربة تعليمية منظمة تساعدك تفهم، تطبّق، وتتابع تقدمك.</p><div class="feature-list"><div><span>01</span><section><b data-i18n="f1">شرح عملي وواضح</b><small data-i18n="f1s">محتوى مرتب من الأساسيات إلى التطبيق.</small></section></div><div><span>02</span><section><b data-i18n="f2">تعلّم في أي وقت</b><small data-i18n="f2s">تابع دروسك بالسرعة والوقت المناسبين لك.</small></section></div><div><span>03</span><section><b data-i18n="f3">تابع تقدّمك</b><small data-i18n="f3s">احتفظ بالكورسات المسجل بها وتقدمك التعليمي.</small></section></div></div></div><div class="feature-visual"><div class="progress-card"><div class="progress-top"><span data-i18n="progressTitle">رحلتك التعليمية</span><b>75%</b></div><div class="progress-line"><i></i></div><div class="lesson-row"><span class="check">✓</span><span data-i18n="lesson1">مقدمة في البرمجة</span><small>12:40</small></div><div class="lesson-row"><span class="check">✓</span><span data-i18n="lesson2">أساسيات كتابة الكود</span><small>18:20</small></div><div class="lesson-row current"><span class="play">▶</span><span data-i18n="lesson3">التطبيق العملي</span><small>09:15</small></div></div><div class="gold-cube">Y</div></div></section>
+
+<section class="cta-section"><div><span class="eyebrow" data-i18n="ctaEyebrow">خطوتك الأولى تبدأ الآن</span><h2 data-i18n="ctaTitle">مستقبلك الرقمي يبدأ <em>بقرار.</em></h2><p data-i18n="ctaText">اختر كورسك الأول وابدأ رحلة التعلّم اليوم.</p></div><a href="#courses" class="btn btn-gold btn-large" data-i18n="browseNow">ابدأ التعلّم الآن ↗</a></section>
+
+<section class="faq-section" id="faq"><div class="section-heading"><div><span class="eyebrow" data-i18n="faqEyebrow">هل لديك سؤال؟</span><h2 data-i18n="faqTitle">أسئلة <em>شائعة</em></h2></div></div><details><summary data-i18n="q1">هل أحتاج خبرة سابقة للبدء؟</summary><p data-i18n="a1">لا، توجد كورسات تبدأ من الصفر وتشرح الأساسيات خطوة بخطوة.</p></details><details><summary data-i18n="q2">هل توجد كورسات مجانية؟</summary><p data-i18n="a2">نعم، يمكنك تصفح الكورسات واختيار المجاني أو المدفوع.</p></details><details><summary data-i18n="q3">كيف يمكنني الدفع؟</summary><p data-i18n="a3">واجهة الدفع الحالية تجريبية. يلزم ربط بوابة دفع معتمدة وتفعيلها قبل استقبال أي مدفوعات حقيقية.</p></details></section>
+</main>
+<footer><a class="brand" href="#"><span class="brand-mark">Y</span><span>YOUMIR <b>PROGRAMMER</b><small data-i18n="tagline">منصتك لبناء مستقبلك الرقمي</small></span></a><p data-i18n="copyright">© 2026 Youmir Programmer. جميع الحقوق محفوظة.</p><a href="mailto:hello@youmirprogrammer.com">hello@youmirprogrammer.com</a></footer>
+
+<div class="modal-backdrop" id="modalBackdrop"><div class="modal" role="dialog" aria-modal="true"><button class="modal-close" id="modalClose">×</button><div id="modalContent"></div></div></div>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body></html>
